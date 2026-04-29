@@ -9,7 +9,8 @@ services:
       POSTGRES_PASSWORD: my_password
       POSTGRES_DB: nodejs_course_database
     ports:
-      - "5432:5432"
+      - '5432:5432'
+
 
   pgadmin:
     image: dpage/pgadmin4
@@ -21,6 +22,6 @@ services:
       PGADMIN_SERVER_PORT: 5432
       PGADMIN_SERVER_NAME: PostgreSQL
     ports:
-      - "8080:8080"
+      - '8080:8080'
     depends_on:
       - postgres
